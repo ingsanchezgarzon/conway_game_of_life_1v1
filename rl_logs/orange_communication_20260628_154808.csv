@@ -1,0 +1,14 @@
+timestamp,generation,msgType,message,status,sessionId
+2026-06-28T15:48:08.063179,0,REQUEST,Received board state,RECEIVED,20260628_154808
+2026-06-28T15:48:08.072392,0,RESPONSE,"Strategy: aggressive, Move: stay",SUCCESS,20260628_154808
+2026-06-28T15:48:08.202563,2,FEEDBACK,"Reward: 248.02, Q-update: 0.0000 -> 37.2030",SUCCESS,20260628_154808
+2026-06-28T15:48:25.363192,100,REQUEST,Received board state,RECEIVED,20260628_154808
+2026-06-28T15:48:25.369441,100,ERROR,'charmap' codec can't encode character '\u2196' in position 69: character maps to <undefined>,FAILED,20260628_154808
+2026-06-28T15:48:43.035415,200,REQUEST,Received board state,RECEIVED,20260628_154808
+2026-06-28T15:48:43.039898,200,ERROR,'charmap' codec can't encode character '\u2191' in position 69: character maps to <undefined>,FAILED,20260628_154808
+2026-06-28T15:48:50.667932,300,REQUEST,Received board state,RECEIVED,20260628_154808
+2026-06-28T15:48:50.674116,300,ERROR,'charmap' codec can't encode character '\u2190' in position 69: character maps to <undefined>,FAILED,20260628_154808
+2026-06-28T15:49:01.203689,400,REQUEST,Received board state,RECEIVED,20260628_154808
+2026-06-28T15:49:01.208250,400,ERROR,'charmap' codec can't encode character '\u2192' in position 69: character maps to <undefined>,FAILED,20260628_154808
+2026-06-28T15:49:09.295680,500,REQUEST,Received board state,RECEIVED,20260628_154808
+2026-06-28T15:49:09.299084,500,ERROR,'charmap' codec can't encode character '\u2199' in position 69: character maps to <undefined>,FAILED,20260628_154808

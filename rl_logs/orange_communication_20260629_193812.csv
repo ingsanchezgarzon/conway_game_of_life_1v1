@@ -1,0 +1,5 @@
+timestamp,generation,msgType,message,status,sessionId
+2026-06-29T19:38:12.083534,100,REQUEST,Board state (sarsa),RECEIVED,20260629_193812
+2026-06-29T19:38:12.084180,100,RESPONSE,[sarsa/aggressive] Plan: ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↓ ↑ ↑,SUCCESS,20260629_193812
+2026-06-29T19:38:12.085530,200,FEEDBACK,[sarsa] reward=0.00 Q:0.0→0.0,SUCCESS,20260629_193812
+2026-06-29T19:38:12.086663,0,CONFIG,Algorithm -> expected_sarsa,SUCCESS,20260629_193812

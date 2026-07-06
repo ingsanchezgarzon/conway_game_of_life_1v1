@@ -1,0 +1,5 @@
+timestamp,generation,msgType,message,status,sessionId
+2026-06-29T19:38:12.075370,100,REQUEST,Board state (qlearning),RECEIVED,20260629_193812
+2026-06-29T19:38:12.076930,100,RESPONSE,[qlearning/balanced] Plan: ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓,SUCCESS,20260629_193812
+2026-06-29T19:38:12.079499,200,FEEDBACK,[qlearning] reward=10.00 Q:0.0→1.5,SUCCESS,20260629_193812
+2026-06-29T19:38:12.081001,0,CONFIG,Algorithm -> expected_sarsa,SUCCESS,20260629_193812

@@ -1,0 +1,4 @@
+timestamp,generation,msgType,message,status,sessionId
+2026-06-29T20:06:29.839603,0,CONFIG,Brain -> anthropic,SUCCESS,20260629_200629
+2026-06-29T20:06:29.850399,100,REQUEST,Board state (anthropic),RECEIVED,20260629_200629
+2026-06-29T20:06:29.851070,100,RESPONSE,[anthropic/balanced] Plan: ↘ ← ↗ ← ← ↓ ↑ ← ← ←,SUCCESS,20260629_200629

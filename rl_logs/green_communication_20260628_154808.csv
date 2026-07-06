@@ -1,0 +1,13 @@
+timestamp,generation,msgType,message,status,sessionId
+2026-06-28T15:48:08.056177,0,REQUEST,Received board state,RECEIVED,20260628_154808
+2026-06-28T15:48:08.065628,0,ERROR,'charmap' codec can't encode character '\u2193' in position 65: character maps to <undefined>,FAILED,20260628_154808
+2026-06-28T15:48:25.360908,100,REQUEST,Received board state,RECEIVED,20260628_154808
+2026-06-28T15:48:25.366465,100,ERROR,'charmap' codec can't encode character '\u2196' in position 68: character maps to <undefined>,FAILED,20260628_154808
+2026-06-28T15:48:43.035018,200,REQUEST,Received board state,RECEIVED,20260628_154808
+2026-06-28T15:48:43.051390,200,ERROR,'charmap' codec can't encode character '\u2196' in position 68: character maps to <undefined>,FAILED,20260628_154808
+2026-06-28T15:48:50.667932,300,REQUEST,Received board state,RECEIVED,20260628_154808
+2026-06-28T15:48:50.678422,300,ERROR,'charmap' codec can't encode character '\u2196' in position 68: character maps to <undefined>,FAILED,20260628_154808
+2026-06-28T15:49:01.202510,400,REQUEST,Received board state,RECEIVED,20260628_154808
+2026-06-28T15:49:01.208250,400,ERROR,'charmap' codec can't encode character '\u2199' in position 68: character maps to <undefined>,FAILED,20260628_154808
+2026-06-28T15:49:09.286783,500,REQUEST,Received board state,RECEIVED,20260628_154808
+2026-06-28T15:49:09.290857,500,ERROR,'charmap' codec can't encode character '\u2198' in position 68: character maps to <undefined>,FAILED,20260628_154808

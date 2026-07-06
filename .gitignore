@@ -1,0 +1,26 @@
+# Environment variables (NUNCA commitear archivos .env con claves reales)
+.env
+.env.local
+.env.*.local
+
+# Node (si alguna vez se necesita build)
+node_modules/
+package-lock.json
+yarn.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs / artifacts
+*.log
+npm-debug.log*
+.tmp/
+
+# Archivos temporales
+.claude/plans/
+.claude/sessions/

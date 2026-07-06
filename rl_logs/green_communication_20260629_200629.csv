@@ -1,0 +1,3 @@
+timestamp,generation,msgType,message,status,sessionId
+2026-06-29T20:06:29.848068,100,REQUEST,Board state (qlearning),RECEIVED,20260629_200629
+2026-06-29T20:06:29.848936,100,RESPONSE,[qlearning/balanced] Plan: ← → → → → → ← → → →,SUCCESS,20260629_200629
